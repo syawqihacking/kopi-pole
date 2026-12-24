@@ -29,7 +29,7 @@
     <!-- Minimalist Top Navigation -->
     <header id="site-header" class="site-header sticky top-0 z-30 bg-light-surface border-b border-transparent transition-colors duration-state-change">
       <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin h-20 md:h-24 flex items-center justify-between gap-gutter-md md:gap-gutter-lg">
-        <a href="#beranda" class="inline-flex items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary" aria-label="Beranda Kopi Pole">
+        <a href="#beranda" class="inline-flex h-11 items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary" aria-label="Beranda Kopi Pole">
           <img src="assets/images/logo-kopi-pole.svg" alt="Kopi Pole" width="1515" height="469" class="h-7 md:h-8 w-auto">
         </a>
 
@@ -45,7 +45,7 @@
             <span class="font-label text-label-lg">Kunjungi Kami</span>
           </a>
 
-          <button id="mobile-menu-btn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change" aria-controls="mobile-menu" aria-expanded="false" aria-label="Buka menu navigasi">
+          <button id="mobile-menu-btn" type="button" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change" aria-controls="mobile-menu" aria-expanded="false" aria-label="Buka menu navigasi">
             <svg id="icon-menu" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
             <svg id="icon-close" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
           </button>
@@ -68,7 +68,7 @@
     <main id="beranda" class="flex-1">
 
       <!-- Clean Modern Hero -->
-      <section class="max-w-6xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-section">
+      <section class="max-w-6xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-12 md:pb-section">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
             <span class="font-mono text-label-sm text-light-secondary">
@@ -79,12 +79,12 @@
 
             <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">Roastery dan kedai kopi serbaguna di Batuan, Sumenep. Nyaman untuk bekerja fokus, bersantai di teras, atau singgah mengambil kopi cepat saji.</p>
 
-            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
-              <a href="#lokasi" class="inline-flex items-center justify-center px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change">
+            <div class="flex flex-wrap items-center gap-gutter-md sm:gap-gutter-lg pt-gutter-sm">
+              <a href="#lokasi" class="inline-flex min-h-[48px] items-center justify-center px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change">
                 <span class="font-label text-label-lg">Lihat Lokasi</span>
               </a>
 
-              <a href="#cerita" class="group inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">
+              <a href="#cerita" class="group inline-flex min-h-[44px] items-center gap-gutter-xs px-1 font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">
                 <span>Baca Cerita Kami</span>
                 <svg class="w-4 h-4 transition-transform duration-200 group-hover:translate-y-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 12l-1.41-1.41L13 16.17V4h-2v12.17l-5.58-5.59L4 12l8 8 8-8z"/></svg>
               </a>
@@ -103,7 +103,7 @@
       </section>
 
       <!-- Airy Story Section -->
-      <section id="cerita" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-section border-t border-light-outline-variant">
+      <section id="cerita" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-12 md:py-section border-t border-light-outline-variant">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
           <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
             <span class="font-mono text-label-sm text-light-secondary">CERITA KAMI</span>
@@ -124,9 +124,9 @@
       </section>
 
       <!-- Sleek Pill-Tab Cafe Zones -->
-      <section id="ruang" class="bg-light-surface-container-low py-section">
-        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+      <section id="ruang" class="bg-light-surface-container-low py-12 md:py-section">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-lg lg:gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
             <div class="flex flex-col gap-gutter-xs">
               <span class="font-mono text-label-sm text-light-secondary">ZONA RUANG</span>
               <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
@@ -135,17 +135,17 @@
             </div>
 
             <!-- Pill Segmented Control -->
-            <div role="tablist" aria-label="Zona ruang Kopi Pole" class="inline-flex flex-wrap items-center gap-gutter-xs p-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant">
-              <button role="tab" id="m-tab-kerja" aria-selected="true" aria-controls="m-panel-kerja" tabindex="0" type="button" class="m-zone-tab px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change">
+            <div role="tablist" aria-label="Zona ruang Kopi Pole" class="grid w-full grid-cols-2 gap-gutter-xs rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-1.5 sm:grid-cols-4 lg:inline-flex lg:w-auto lg:flex-wrap lg:items-center lg:rounded-full">
+              <button role="tab" id="m-tab-kerja" aria-selected="true" aria-controls="m-panel-kerja" tabindex="0" type="button" class="m-zone-tab flex min-h-[44px] w-full items-center justify-center rounded-full px-gutter-md py-2 bg-light-primary text-light-on-primary transition-colors duration-state-change lg:min-h-0 lg:w-auto">
                 <span class="font-label text-label-lg">Kerja</span>
               </button>
-              <button role="tab" id="m-tab-santai" aria-selected="false" aria-controls="m-panel-santai" tabindex="-1" type="button" class="m-zone-tab px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <button role="tab" id="m-tab-santai" aria-selected="false" aria-controls="m-panel-santai" tabindex="-1" type="button" class="m-zone-tab flex min-h-[44px] w-full items-center justify-center rounded-full px-gutter-md py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change lg:min-h-0 lg:w-auto">
                 <span class="font-label text-label-lg">Nongkrong</span>
               </button>
-              <button role="tab" id="m-tab-roastery" aria-selected="false" aria-controls="m-panel-roastery" tabindex="-1" type="button" class="m-zone-tab px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <button role="tab" id="m-tab-roastery" aria-selected="false" aria-controls="m-panel-roastery" tabindex="-1" type="button" class="m-zone-tab flex min-h-[44px] w-full items-center justify-center rounded-full px-gutter-md py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change lg:min-h-0 lg:w-auto">
                 <span class="font-label text-label-lg">Roastery</span>
               </button>
-              <button role="tab" id="m-tab-cepat" aria-selected="false" aria-controls="m-panel-cepat" tabindex="-1" type="button" class="m-zone-tab px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <button role="tab" id="m-tab-cepat" aria-selected="false" aria-controls="m-panel-cepat" tabindex="-1" type="button" class="m-zone-tab flex min-h-[44px] w-full items-center justify-center rounded-full px-gutter-md py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change lg:min-h-0 lg:w-auto">
                 <span class="font-label text-label-lg">Cepat Saji</span>
               </button>
             </div>
@@ -219,7 +219,7 @@
       </section>
 
       <!-- Clean Typographic Menu List -->
-      <section id="menu" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-section">
+      <section id="menu" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-12 md:py-section">
         <div class="flex flex-col gap-gutter-xl">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
             <div class="flex flex-col gap-gutter-xs">
@@ -246,7 +246,7 @@
       </section>
 
       <!-- Minimalist Location & Hours -->
-      <section id="lokasi" class="bg-light-surface-container-low py-section">
+      <section id="lokasi" class="bg-light-surface-container-low py-12 md:py-section">
         <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
             <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
@@ -272,13 +272,13 @@
                 </div>
               </div>
 
-              <div class="flex flex-wrap items-center gap-gutter-sm">
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=Perum%20Griya%20Berkat%20Regency%2C%20Aredake%2C%20Batuan%2C%20Kec.%20Batuan%2C%20Kabupaten%20Sumenep%2C%20Jawa%20Timur%2069451" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-secondary text-light-on-secondary hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change">
+              <div class="flex flex-col items-stretch gap-gutter-sm sm:flex-row sm:flex-wrap sm:items-center">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Perum%20Griya%20Berkat%20Regency%2C%20Aredake%2C%20Batuan%2C%20Kec.%20Batuan%2C%20Kabupaten%20Sumenep%2C%20Jawa%20Timur%2069451" target="_blank" rel="noopener noreferrer" class="inline-flex w-full min-h-[48px] items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-secondary text-light-on-secondary hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change sm:w-auto">
                   <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.71 11.29l-9-9c-.39-.39-1.02-.39-1.41 0l-9 9c-.39.39-.39 1.02 0 1.41l9 9c.39.39 1.02.39 1.41 0l9-9c.39-.38.39-1.02 0-1.41zM14 14.5V12h-4v3H8v-4c0-.55.45-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg>
                   <span class="font-label text-label-lg">Buka Google Maps</span>
                 </a>
 
-                <button id="m-copy-address-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change">
+                <button id="m-copy-address-btn" type="button" class="inline-flex w-full min-h-[48px] items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change sm:w-auto">
                   <svg id="m-copy-icon" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
                   <svg id="m-copy-check-icon" class="w-5 h-5 text-light-secondary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
                   <span id="m-copy-address-label" class="font-label text-label-lg">Salin Alamat</span>
@@ -302,18 +302,18 @@
                   <path d="M 208 0 L 208 380" stroke="#FFFFFF" stroke-width="12"></path>
                   <path d="M 432 0 L 432 380" stroke="#FFFFFF" stroke-width="12"></path>
 
-                  <text x="320" y="170" text-anchor="middle" fill="#44483F" font-family="Space Mono, monospace" font-size="10" letter-spacing="1">JL. RAYA BATUAN</text>
-                  <text x="204" y="280" text-anchor="middle" fill="#44483F" font-family="Space Mono, monospace" font-size="9" transform="rotate(-90 204 280)">JL. AREDAKE</text>
+                  <text x="104" y="170" text-anchor="middle" fill="#44483F" font-family="Space Mono, monospace" font-size="18" letter-spacing="0.5">JL. RAYA BATUAN</text>
+                  <text x="200" y="285" text-anchor="middle" fill="#44483F" font-family="Space Mono, monospace" font-size="16" transform="rotate(-90 200 285)">JL. AREDAKE</text>
 
-                  <circle cx="528" cy="88" r="5" fill="#256864"></circle>
-                  <text x="528" y="110" text-anchor="middle" fill="#44483F" font-family="Inter, sans-serif" font-size="11">Kec. Batuan</text>
+                  <circle cx="528" cy="88" r="6" fill="#256864"></circle>
+                  <text x="528" y="116" text-anchor="middle" fill="#44483F" font-family="Inter, sans-serif" font-size="18">Kec. Batuan</text>
 
                   <g transform="translate(320, 148)">
                     <circle cx="0" cy="0" r="22" fill="#ADEFE9" opacity="0.7"></circle>
                     <circle cx="0" cy="0" r="10" fill="#2A3C1D"></circle>
                     <circle cx="0" cy="0" r="3.5" fill="#FFFFFF"></circle>
-                    <rect x="-62" y="-48" width="124" height="30" rx="15" fill="#2A3C1D"></rect>
-                    <text x="0" y="-29" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="600" font-size="11">Kopi Pole · Batuan</text>
+                    <rect x="-96" y="-62" width="192" height="40" rx="20" fill="#2A3C1D"></rect>
+                    <text x="0" y="-36" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="600" font-size="18">Kopi Pole · Batuan</text>
                   </g>
                 </svg>
               </div>
