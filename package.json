@@ -1,0 +1,14 @@
+{
+  "name": "kopi-pole-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page statis Kopi Pole — Clean Modern (desain dari Google Stitch).",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "build:css": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/css/styles.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
