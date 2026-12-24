@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://kopi-pole.vercel.app/sitemap.xml
