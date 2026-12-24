@@ -43,7 +43,8 @@ disajikan secara lokal.
 
 ## Mengubah konten
 
-- **Teks, menu, harga, alamat, jam buka:** edit `index.html`.
+- **Teks, menu, harga, alamat, jam buka:** edit `index.html` (bagian menu saat ini
+  berupa placeholder “segera hadir” sampai daftar menu resmi tersedia).
 - **Warna, font, spacing, radius:** edit token di `tailwind.config.js`.
 - **Gambar:** semua foto suasana sudah memakai foto asli Kopi Pole dari folder
   proyek (`WhatsApp Image ...`), dikonversi ke WebP + fallback JPG:
